@@ -10,6 +10,7 @@ import { EditModeProvider } from "@/contexts/edit-mode"
 import { EditModeToggle } from "@/components/shared/edit-mode-toggle"
 import { SpeedInsights } from "@vercel/speed-insights/next"
 import { Inter, Cairo } from "next/font/google"
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 const inter = Inter({
   subsets: ["latin"],
